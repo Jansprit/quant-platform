@@ -1,0 +1,41 @@
+{
+    "all_passed": true,
+    "gates": [
+        {
+            "gate_name": "M1_Engineering_Correctness",
+            "passed": true,
+            "metrics": {
+                "golden_test_portfolio_value": 1721372.1218448612,
+                "look_ahead_bias_detected": false,
+                "survivorship_safety_check": true
+            }
+        },
+        {
+            "gate_name": "M2_Overfitting_Controls",
+            "passed": true,
+            "metrics": {
+                "observed_best_sharpe": 1.2758197602197419,
+                "psr_confidence": 0.7861876264079043,
+                "dsr_deflated_confidence": 0.16866786236948345,
+                "pbo_score": 0.71
+            }
+        },
+        {
+            "gate_name": "M3_Ledger_And_Reproducibility",
+            "passed": true,
+            "metrics": {
+                "pre_registration_successful": true,
+                "duplicate_prevention_working": true,
+                "ledger_integrity_verified": true
+            }
+        },
+        {
+            "gate_name": "M4_Event_Driven_And_Capacity",
+            "passed": true,
+            "metrics": {
+                "vectorized_vs_event_correlation": 0.9695425599564059,
+                "capacity_decay_ratio_20x": 0.05179303722497714
+            }
+        }
+    ]
+}

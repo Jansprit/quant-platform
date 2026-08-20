@@ -1,0 +1,10 @@
+# Root-level exclusions — only the quant_platform/ package is intended for the repo.
+# The duplicate root-level scripts and manifest are kept locally but not published.
+milestone1 (2).py
+milestone2 (2).py
+milestone3 (2).py
+milestone4 (2).py
+qa_gates (2).py
+quant_platform_manifest.py
+quant_platform.zip
+.claude/
